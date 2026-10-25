@@ -1336,7 +1336,17 @@
    "motifs": "A fun-house grin with nobody behind it; a ride that clicks one notch; chain-link; the flare pulsing once on the beat; the glow on the clouds seen from an East Van lane; a coyote keeping the fence line.",
    "source_photo": "EV_0197",
    "site_summary": "East of the last East Van streets the road passes a fairground, closed for the night, and crosses the city line. Beyond a fence is the refinery: tanks, towers, steam, and a flare that burns all night and can be seen from East Van without anyone looking at it. Terminal City is where things are made; this is where the versions it has let go of stop coming back. The fairground is the last familiar place before the road continues toward the burn. At night the painted faces keep smiling at nobody.",
-   "video_placeholder": {},
+   "video_placeholder": {
+    "url": "https://storage.googleapis.com/terminal-city/videos/inferno/inferno-7565b171.mp4",
+    "poster": "https://storage.googleapis.com/terminal-city/videos/inferno/inferno-7565b171-poster.jpg",
+    "sha1": "7565b171fa94094a136731d8b4adfc781d5cb3ad",
+    "source": "td-lab/renders/inferno_video_v3.mp4",
+    "seconds": 200.02,
+    "poster_at": 100.01,
+    "credits": [],
+    "stock": true,
+    "cut_version": "video_v3"
+   },
    "lyric": [],
    "needs_art": "plate: none yet (D-058: no paid generation; the page runs without it)",
    "chapter_sha1": "56023c7c67bc8c895d28cc8fdd35bc4c1e2b1704",
