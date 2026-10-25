@@ -1,8 +1,8 @@
 {
  "_about": "Storybook retellings of the field guide, one per named card, written at a preteen/teen reading level (Steve, 2026-09-08: 'each element its own title, a few paragraphs and a generated image'). The GUIDE is canon; these are retellings of it and must never contradict it. When a new guide draft lands, re-read each story against its card and refresh this file (guide_sha1 says which draft they were written from). image_prompt = the scene for the page's illustration (story_plates.py adds the shared style). preface = the map page's introduction. Placeholder slots get no story. motifs = the node's arcane motifs (canon/STYLE.md: symbols painted on walls, wires out of trees, the card's disturbance) for the hybrid plate prompt. source_photo = the master drawing's locked source photograph (EV id), set only where the node has no tagged photo yet (T75 interim) or to override the auto pick. hook = the one line under the video slot (site review FB-01/24). no_rule = explicit per-node exception (print no rule). draft_note = a retelling ahead of the guide, flagged in reports. video_url = the chapter's YouTube URL when the video is published (the video slot; the master plate holds it until then). redirects = old slug → new slug (build_site.py writes a tiny redirect page at the old dir). credits = the discreet creator / tool line in every colophon (Steve, 2026-09-11). MIRROR: paragraphs + hook + title come from canon/story/story.json (mirror_story.py) — never edit them here; chapter_sha1 = the chapter they mirror.",
  "reading_level": "preteen/teen (ages ~11-15)",
- "guide_draft": "1.5",
- "guide_sha1": "42732f74110312b37548c94d616fa35c0c77dd91",
+ "guide_draft": "1.6",
+ "guide_sha1": "7b6f0e6c36bbec14aebd000bdf5db9886a671e21",
  "written": "2026-09-10",
  "north_star": "THE CITY MUST NOT FALL SILENT.",
  "preface": [
@@ -32,7 +32,7 @@
    },
    "hook": "Before sunrise, someone feeds the crows at Trout Lake. That is the whole meeting.",
    "card_sha1": "55c7b8ba7dd761dd1fe15de71f3380dda931cb6a",
-   "chapter_sha1": "48ed1671d193afa833dc514ce872cff8375051db",
+   "chapter_sha1": "36f63c8fffe1bef106978a958593eb16956361d9",
    "site_summary": "Every morning before the sun, a thin mist lies on Trout Lake, and the day's first meeting happens where almost nobody sees it. If you walked past you would see a murder of crows in a tree by the water and one weathered street artist on a bench, paint on their hands, feeding them. That is the whole meeting. The crows are reporting: they spent yesterday over the roofs, wires, walls and parks and noticed which corners have gone quiet and where music, art and attention are running thin. They do not speak English. The painter understands anyway. No chairperson, no agenda, no minutes. The meeting decides what the city needs today.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/morning-meeting/morning-meeting-bfc571a6.mp4",
@@ -96,7 +96,7 @@
    },
    "hook": "Some mornings the whole city wakes up knowing the same thing, and nobody said it.",
    "card_sha1": "52997ffc7ce7727ce36ae4d9862c9bdf531b6088",
-   "chapter_sha1": "1f69e56a2831897521ddabff8d33ee5ac9c0e3bf",
+   "chapter_sha1": "92a5f4c9dc71af9229a2c893090fa847393e10bc",
    "site_summary": "Some mornings the whole city wakes up knowing the same thing, and nobody said it. Before sunrise a thin mist drifts out of Trout Lake, where it waited through the meeting, and settles over every district, catching on wires, wet paint, rails, glass and branches. It carries no instructions. Nothing is written in the air. But under it, things that have nothing to do with each other change together: a painter turns to a wall she was not going to paint, a radio three streets away changes its tone at the same moment. That is how you spot it. The mist carries what is needed, not how to do it.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/morning-mist/morning-mist-96620629.mp4",
@@ -159,7 +159,7 @@
    },
    "hook": "The right song, at the right moment, out of somebody else's window.",
    "card_sha1": "f6408ef13011aa957d7858152bd0f2e572a5f905",
-   "chapter_sha1": "7e1fa401e73f80f6a93208df7b5c95749ac8ff31",
+   "chapter_sha1": "0b15894cb43a5b6e565ea99142434a0d759cb991",
    "site_summary": "Look up in an East Van lane: poles, layers of wires, trolley lines, transformers. Add every radio, every car stereo, every pair of headphones and the bass leaking under a warehouse door, and you have the Wire Choir. It is how Terminal City sings to itself. When a neighbourhood goes quiet the Choir leans on coincidence: somebody's car at a red light playing the exact song, a band rehearsing through a wall you happen to be leaning on, a window left open. You still choose what you listen to. You really did. The timing was just a little too good. No one hears the broadcast as an announcement.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/wire-choir/wire-choir-a475b3be.mp4",
@@ -222,7 +222,7 @@
    "hook": "Every city needs a clock. Vancouver rides inside its.",
    "author_note": "story = Steve's own text verbatim (sas-project-mgmt/canon/drafts/the-clock-2026-09-10.md), his one-line paragraphs grouped; the first two sentences are the hook",
    "card_sha1": "6117516a3a57aebca7b7f9caac8144a55c178240",
-   "chapter_sha1": "52539f749fcedcbc54e3c95ec5531e3fd48bd939",
+   "chapter_sha1": "38007539bfab6513245882dbacf04ff5956331a7",
    "site_summary": "Terminal City calls the SkyTrain the Clock. All day it moves above and beneath the streets, closing doors, sounding chimes, crossing itself and pulling away again. Thousands of people use it to get somewhere; almost none notice what else it is doing. The trains do not follow the rhythm of the city. The city follows the trains. A door closes at Commercial–Broadway and, somewhere across town, a light changes. The Clock does not tell Terminal City what time it is. It distributes time. Occasionally it drifts, by a second or two, and the whole city feels late. Then a train passes, the doors close, and the city catches up.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/clock/clock-f759d4e4.mp4",
@@ -289,7 +289,7 @@
    },
    "hook": "The cranes are not loading ships. They are listening to somewhere else.",
    "card_sha1": "ddf9d26d2c2572871296f62367064a740fe5e708",
-   "chapter_sha1": "cfae3ebaadf1a2565392b5430f35d4135876dbd6",
+   "chapter_sha1": "e1b693386fd482abaa9a48e2cb6a832277731b8a",
    "site_summary": "Down at the port the giant cranes stand along the water. To most people they are machinery. In Terminal City they are the Probes, and they are not loading ships. They are listening to somewhere else. Ships leave the harbour with questions and come back with weather, objects, languages, sounds, rumours, materials and patterns nobody here has seen before, and the cranes lift it all ashore. Sometimes the cargo is only the box the information travelled in. Without the Probes the city would only ever feed on itself. If you see a crane turned to face inland instead of the sea, it has learned something.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/probes/probes-715bf132.mp4",
@@ -352,7 +352,7 @@
    },
    "hook": "On wet nights the puddles show rails the street no longer has.",
    "card_sha1": "ba78875a5745dfad592f1975bb749ee0010e6f5b",
-   "chapter_sha1": "e20e59df9cac91942955b3d510e71a2e113f79c9",
+   "chapter_sha1": "d48427b3fccd5d4fcbd149ec611e8c0b9e198a6e",
    "site_summary": "Vancouver has taken a lot of routes off its maps: streetcar rails, rail spurs, stops that used to matter. On wet nights they come back. Look into a puddle on a street with no tracks and you may see rails shining in the reflection. This is the Old Line. It does not run on a timetable and it does not care what the current map says; old alignments and old versions of a corner are all still there under the asphalt, all still in use. The Freight shares its rails but does the opposite job: the Freight removes what cannot stay, and the Old Line keeps what must not be forgotten.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/old-line/old-line-79a0c5e2.mp4",
@@ -413,7 +413,7 @@
    },
    "hook": "Some of the people painting the walls are holding the city together. You cannot tell which.",
    "card_sha1": "ccd1142f8ac5afb17c54e1c0e42a4a0ad26c4d59",
-   "chapter_sha1": "5a2ac2db1a31942fc5d320a86014a421facbbcb4",
+   "chapter_sha1": "8aa0aacd4c4b19eaaf89178ef232e213eeab7b53",
    "site_summary": "Painters, graffiti writers, sticker makers, paste-up crews, photographers, anyone up a ladder at an odd hour with a bucket and work clothes. Some of them are Repair People. Most are not. You cannot tell which. A Repair Person treats a crack in a wall the way a plumber treats a burst pipe: what the city sees as a tag, a sticker, a mural or a fresh coat of paint may be structural maintenance. They are hard to get to know. Ask one a question and you get a short answer and a person already turning back to the work. Everything they fix stays visible, because the repair is also the art, and the art is what keeps people noticing.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/repair-people/repair-people-3ad7c36a.mp4",
@@ -476,7 +476,7 @@
    },
    "hook": "Every evening the crows go home from work.",
    "card_sha1": "fd4430bb35648617da7e8621dc58928618020166",
-   "chapter_sha1": "368bc141217c6ab998b1c07af2f4bb37523396f2",
+   "chapter_sha1": "124b5d8ede7a6c6e668b5ffb3fc05a1fd978e2bf",
    "site_summary": "Crows spend the day inspecting roofs, windows, wires and streets, then commute east in the evening. Their observations reach the Morning Meeting, but a view is not the whole truth. They return to uncertain places and change position when a familiar perch stops telling them enough. To a passerby, this looks like birds waiting around. Some days that is exactly what careful work looks like.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/crows/crows-872b73c1.mp4",
@@ -541,7 +541,7 @@
    },
    "hook": "Maintenance is not the point of the city.",
    "card_sha1": "34cba6476c400afe1ab800cc2927fef3499ff3a5",
-   "chapter_sha1": "692626453a7b2c0a235bef78ccf7ef58ca23a50d",
+   "chapter_sha1": "556e25611113c10956cca2c17fba3b8513eb7b46",
    "site_summary": "In Terminal City the sunset is a shift change. All day the city has been inspected and patched and kept in time. As the light goes through the wires and over the rooftops, the Repair People put their brushes down, the crows head home, and the daytime systems hand the city to the night. You feel it without knowing why: around sunset people want to stop working, walk, meet someone, eat, listen, make something, go out. That is not an accident. Maintenance is not the point of the city. Maintenance exists so that people can eventually stop working, and the sunset is the moment they are allowed to.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/sunset/sunset-5a0eb16f.mp4",
@@ -610,7 +610,7 @@
    },
    "hook": "The sixth hour of music, when the walls start to breathe.",
    "card_sha1": "d7a6682082a1bd3ef4ab2388b22eec11e9e2676a",
-   "chapter_sha1": "2844784e449cec595655a20315b8a6a4b20de59b",
+   "chapter_sha1": "19ba200aeee711fe1b5597feb73723ed51e95155",
    "site_summary": "The Sixth Hour begins with the music and counts six uninterrupted hours, not the hour on a clock. Deep into a warehouse gathering, a doorway can feel slightly misplaced and a wall a little farther away. Small moths pass before steady lamps and make shadows that briefly find the beat. People dance, rest and make room. The room’s oddness does not require an explanation to keep the evening going.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/sixth-hour/sixth-hour-7929f7aa.mp4",
@@ -694,7 +694,7 @@
    },
    "hook": "Something already knows where tonight is.",
    "card_sha1": "aea618f18a29ce50d0be1ec36d33bfa9bdd28250",
-   "chapter_sha1": "b0c72e2ca790ec1dd48ae0180ba893dadf1d7a25",
+   "chapter_sha1": "2f4c3db31c56ed367e9a573a3008ea94fbcec42e",
    "site_summary": "Coyotes know the night through passages: the lane that still goes through, the gate that no longer does, the room audible only around the next corner. Terminal City calls these scouts the Nocturnals. They can try a familiar route and find it shut. They can find another. A person who notices may follow, but the choice belongs to the person. The animal has more of the night to cover.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/nocturnals/nocturnals-608f0abc.mp4",
@@ -763,7 +763,7 @@
    },
    "hook": "The fog takes the city apart and puts it back almost right.",
    "card_sha1": "6dbfe999510aa39cba57b3f9720335700dbec706",
-   "chapter_sha1": "5d558a8d376bcc03b6156b99f99a7ceabfe86645",
+   "chapter_sha1": "6a8a78f680e20bf302ce1c5c9d12eeb846b17bb2",
    "site_summary": "The Repair People patch the city all day, one wall at a time. Some things cannot be patched. For those, Terminal City has the fog. Late at night, after the rooms have emptied and the Freight has taken away what cannot stay, fog comes in from the water and covers the shoreline, the tracks, the lights, the skyline, until enough of Vancouver is hidden for Terminal City to be rebuilt underneath. This is the full rebuild, the one that fixes what a brush cannot. When the fog lifts the city is back. Almost. One familiar thing is gone, or shifted, or slightly wrong, and nobody announces it.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/terminal-fog/terminal-fog-8ab05377.mp4",
@@ -845,7 +845,7 @@
    "hook": "Where nobody looks anymore, the night stays.",
    "source_photo": "EV_0058",
    "card_sha1": "c5b54f7ba90ad1a1862719bd3c9708cae5b7db04",
-   "chapter_sha1": "4f5bbf5e4d8fb8868f9dec3026d30b0c6527b6d2",
+   "chapter_sha1": "e5198ad45ef4732fe7b85b9de175a3337a20755d",
    "site_summary": "Not every part of the city gets looked at. Sealed doors, empty windows, a sign for a shop that closed years ago, a painting on a wall nobody walks past anymore. Where attention has withdrawn, the night stays, even at noon. This is the Eternal Night. It is not a place so much as a condition, and it is the one thing Terminal City works against. Not a villain. Just forgetting. When people stop noticing a room, a wall, a habit a neighbourhood had, the night settles into it and what was there goes missing, quietly. Everyone who lives here knows what this city looks away from; the chapter does not pretend otherwise. It shows the looking away, never the people it is done to. The Eternal Night keeps nothing. It only shows the city where it has stopped looking, and the city's answer is to look again.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/eternal-night/eternal-night-7fc83d70.mp4",
@@ -908,7 +908,7 @@
    },
    "hook": "Keep moving, and the edge of the city holds.",
    "card_sha1": "6cae7f9febce8efe20403b51b3aff31197e31593",
-   "chapter_sha1": "00d86e2e596c37ef0f98a9f36ded7413243002cf",
+   "chapter_sha1": "66c89b5e04eff1437bb3da49c5d4d7e5610ccbc2",
    "site_summary": "The seawall looks like a path. It is also the edge of the city, and edges have to be checked. Every walker, runner and cyclist on the seawall, and every person who cannot sleep and goes for a walk along the water at two in the morning, is checking it without knowing. In Terminal City their movement is what keeps the edge in place: a person tracing the city's edge, again and again, holds that edge where it is. When the movement thins out, a stretch of path can start to drift, or a lamp repeats itself farther around the bend than it should. The rule is the shortest one in the city. Keep moving.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/outer-circuit/outer-circuit-4743a4e0.mp4",
@@ -973,7 +973,7 @@
    },
    "hook": "The one place the city cannot hear itself.",
    "card_sha1": "ded301d437dc7eabf5de4b2312b2fdb56b478f15",
-   "chapter_sha1": "39e322e8ff12fb227d7c5becf7a0b7811a8d1f26",
+   "chapter_sha1": "1d0feb470596e8606c7f810740a795fb5652feb7",
    "site_summary": "At the edge of Stanley Park the Wire Choir goes quiet. Inside, it fails completely. Schedules turn approximate, clocks drift, and the ideas you were carrying in simply disappear. This is the Green Static, where Terminal City loses its orderly surface signal. Underground mycelium remains alive, carrying fragments without clear instructions. That is the point. In place of the lost signal come things nobody sent: a melody, a colour, a rhythm that refuses the grid. Artists and Repair People walk into the trees on purpose to lose the signal and see what turns up instead. Whatever they bring out is unauthorized, and unauthorized does not mean unwanted.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/green-static/green-static-618e13ad.mp4",
@@ -1042,7 +1042,7 @@
    },
    "hook": "Everyone agrees there is a beach at the bottom.",
    "card_sha1": "67ade8e800e32442a1912fabfd08c918086258a3",
-   "chapter_sha1": "96337d025326f132c136aeea02e09da9a752c532",
+   "chapter_sha1": "ffa2e029b1c4b6c3b575bd1895d951a981a28661",
    "site_summary": "At the far western edge of the city a long wooden staircase drops through the trees toward Wreck Beach. Everyone agrees there is a beautiful beach at the bottom. Nobody agrees on how many steps it takes to get there. The stair is the city's way out. It feeds something Terminal City cannot make for itself: scale, sky, sea, the feeling of leaving the useful world behind for a while. People stand at the bottom and feel small and glad about it, and the city receives that too. The stairs know when you are counting. Stop, and they add steps.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/endless-stair/endless-stair-a8f9a5fb.mp4",
@@ -1133,7 +1133,7 @@
    },
    "hook": "Past the mountains the signal ends. People go anyway.",
    "card_sha1": "2ed48d4ee1f68b0793a945e825af59f9ec560c19",
-   "chapter_sha1": "432604bf12b47b47c7cfeed24c699700295977c9",
+   "chapter_sha1": "0d08dc7b3c9d9a975241210958cd6f2d16324d6f",
    "site_summary": "Past the mountains the city's signal ends, and that is where The Beyond begins: the forests, the rivers, the highways, and the temporary towns of speakers, lights and tents that appear in the wilderness for a weekend and vanish. Vancouver people leave the grid for The Beyond and come back different, with rhythms the city has never played and ways of being together the streets did not have before. The Probes bring the machine version of outside news through the port. The Beyond brings the human version, on dusty cars, at dawn. Leave with the old map. Return with something the map cannot name.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/beyond/beyond-d51587ae.mp4",
@@ -1206,7 +1206,7 @@
    "hook": "Some things only make sense from across the water.",
    "source_photo": "EV_0073",
    "card_sha1": "d92e7cb5378658456dffc16ede1228515a322707",
-   "chapter_sha1": "474210e836f6aa65aec9be8e909a79121242bdc1",
+   "chapter_sha1": "391fe441155c36d9222281b29cf58354785f5d33",
    "site_summary": "Across Burrard Inlet the lights of North Vancouver climb the lower slopes of the mountains. On the right night, seen from this side of the water, they arrange themselves into long flowing shapes, like a script in a language nobody here speaks. Cross the bridge and they are apartments again. That is not a trick. Some things cannot be understood up close; they only resolve after a distance has been crossed, water, language, a different way of living. The Far Shore is where the things the city cannot understand are turned into things it can use, and the water in between is what does the work.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/far-shore/far-shore-2bb61125.mp4",
@@ -1275,7 +1275,7 @@
    "hook": "The train does not arrive at 3:17. 3:17 arrives with the train.",
    "source_photo": "EV_0094",
    "card_sha1": "72b9663c9cbb915f10a7091a5356eda1ce14edd4",
-   "chapter_sha1": "f712df01f72f1651be9c7a6ba6af54579a0ba80f",
+   "chapter_sha1": "966b15820546cec7429d2593c0f86933ca1e1001",
    "site_summary": "Late at night a freight train crosses the East Van rail corridor by the False Creek flats. The train does not arrive at 3:17. 3:17 arrives with the train: every clock within earshot holds at 3:17 for as long as the cars are passing and lets go when the last one has. The Freight is how Terminal City throws things away. Failed repairs, old versions of a corner, the residue of a long night, anything the city cannot reconcile is loaded and carried out. Nobody has explained who does the loading. The train goes on longer than it should. Cars repeat. Which is one more reason not to count them.",
    "video_placeholder": {
     "url": "https://storage.googleapis.com/terminal-city/videos/3-17-freight/3-17-freight-3c76f497.mp4",
@@ -1349,7 +1349,7 @@
    },
    "lyric": [],
    "needs_art": "plate: none yet (D-058: no paid generation; the page runs without it)",
-   "chapter_sha1": "56023c7c67bc8c895d28cc8fdd35bc4c1e2b1704",
+   "chapter_sha1": "7746007122ed7e7c5fcf1681d98f7dd3fe80f99b",
    "card_sha1": "14bbfac2b3a5f53e410788c62e2337a426ee1b2b"
   }
  },
@@ -1366,8 +1366,8 @@
   "portrait": "/Users/stevehiehn/terminal-city/album-art/assets/credits/steve.png",
   "_portrait_note": "Steve's photo (2026-09-11); shown small, round, greyscale on the home page only"
  },
- "story_draft": "1.10",
- "story_sha1": "bbb7f00978fc4abcc9ab72f7280e263690606619",
+ "story_draft": "1.11",
+ "story_sha1": "cac9dc2d1a00cb218c8fbb13850687a64730e70f",
  "lyrics_source": {
   "file": "sas-project-mgmt/canon/drafts/chapter-lyrics-2026-10-10.md",
   "sha1": "a20ec2a3817f8c3a2b89a2844bdcda16c090866a",
